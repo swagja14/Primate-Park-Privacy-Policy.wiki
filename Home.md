@@ -37,3 +37,6 @@ B. Other services we use
 4. How we clear/delete your collected data
 
    You may contact us about deleting your data and removing your playfab account from our server.
+
+5. If any information needs to be removed email me
+jaggerdm2010@gmail.com
